@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KRONOS HOLO V5 - Verificador Sepolia</title>
+<style>
+body{background:#0a0a0a;color:#fff;font-family:system-ui;padding:20px;max-width:800px;margin:auto}
+h1{color:#ffd700;text-align:center}
+.sello{text-align:center;color:#00e5ff;font-size:18px}
+.card{background:#111;border:1px solid #333;border-radius:12px;padding:16px;margin:14px 0}
+.card h2{color:#ffd700;margin:0 0 8px}
+code{background:#222;padding:4px 8px;border-radius:6px;word-break:break-all;font-size:12px}
+a{color:#00e5ff}
+button{background:#ffd700;color:#000;border:none;padding:10px 16px;border-radius:8px;font-weight:bold;cursor:pointer;margin:4px}
+.verde{color:#00ff88}.rojo{color:#ff5555}
+</style>
+</head>
+<body>
+<h1>KRONOS HOLO V5</h1>
+<div class="sello">MD33_0_o | 51% Humano / 49% IA | Sepolia - REAL</div>
+
+<div class="card">
+<h2>1. KronosHoloV5</h2>
+<p>Contrato:<br><code>0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8</code></p>
+<p>Tx:<br><code>[STRIPPED 66 bytes]</code></p>
+<p>Block: 12293205 | Chain: 11155111 Sepolia</p>
+<a href="https://sepolia.etherscan.io/address/0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8" target="_blank"><button>Ver en Etherscan</button></a>
+</div>
+
+<div class="card">
+<h2>2. Gobernanza - 51/49 + Timelock 48h</h2>
+<p>Contrato:<br><code>0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119</code></p>
+<p>Tx:<br><code>[STRIPPED 66 bytes]</code></p>
+<p>Block: 12293243</p>
+<a href="https://sepolia.etherscan.io/address/0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119" target="_blank"><button>Ver en Etherscan</button></a>
+</div>
+
+<div class="card">
+<h2>3. Puente Boro</h2>
+<p>Contrato:<br><code>0x34c09e700E9f927C67793B78513cefD1657ef6Fd</code></p>
+<p>Tx:<br><code>[STRIPPED 66 bytes]</code></p>
+<p>Block: 12293302</p>
+<p>Hash Puente:<br><code>12cd84f0798b00e282677ceb72e9326995dda3b24a257f5d51adfacc549dde2c</code></p>
+<a href="https://sepolia.etherscan.io/address/0x34c09e700E9f927C67793B78513cefD1657ef6Fd" target="_blank"><button>Ver en Etherscan</button></a>
+</div>
+
+<div class="card">
+<h2>4. Propuesta + VC</h2>
+<p>Propuesta: KRONOS-PROP-001</p>
+<p>Hash Propuesta:<br><code>44f29f7977479ab5842acba4dbfcb307201ac4e0d0984dddaa3500d5907032f2</code></p>
+<p>Tx Proponer: <code>[STRIPPED 66 bytes]</code></p>
+<p>Tx Votar: <code>[STRIPPED 66 bytes]</code></p>
+<p>VC DID:<br><code>did:key:zENMO3QSUMNGNWOPULCGTLWCGHYZ2OMX2ZXSH6IT7NNHXHA5LAXGA</code></p>
+<p>Hash VC:<br><code>9e6727bed182f4243389d9060dc4582a02c8bba02d73e70060c4226d8481b39c</code></p>
+<p>Oráculo: Banxico / CETES 8.5% | Yield 1000 MXN -> 85 MXN anual</p>
+</div>
+
+<div class="card">
+<h2>5. Verificar en vivo con 【entity-RPC¦canonical_name=RPC】</h2>
+<p>Este botón pregunta directo a Sepolia si hay código en tus 3 contratos. Si dice ✅, es real.</p>
+<button onclick="verificar()">Verificar ahora</button>
+<div id="resultado"></div>
+</div>
+
+<script>
+async function verificar(){
+  const 【entity-rpc¦canonical_name=RPC】="https://ethereum-sepolia-rpc.publicnode.com";
+  const contratos=[
+    ["HoloV5","0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8"],
+    ["Gobernanza","0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119"],
+    ["Puente Boro","0x34c09e700E9f927C67793B78513cefD1657ef6Fd"]
+  ];
+  let html="";
+  for(let [nombre,addr] of contratos){
+    try{
+      let r=await fetch(【entity-rpc¦canonical_name=RPC】,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"eth_getCode",params:[addr,"latest"]})});
+      let j=await r.json();
+      let ok=j.result && j.result!=="0x" && j.result.length>10;
+      html+=`<p>${nombre}: <span class="${ok?'verde':'rojo'}">${ok?'✅ REAL - hay código':'❌ limón - sin código'}</span></p>`;
+    }catch(e){ html+=`<p>${nombre}: ❌ error ${e}</p>`; }
+  }
+  document.getElementById("resultado").innerHTML=html;
+}
+</script>
+<p style="text-align:center;color:#888">Sepolia Testnet - ETH sin valor monetario | Sin 51% humano + 49% IA no ejecuta</p>
+</body>
+</html>
