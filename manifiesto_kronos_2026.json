@@ -1,0 +1,22 @@
+{
+  "proyecto": "KRONOS - Arquitectura de Legado Digital",
+  "documento": "manifiesto_kronos_2026.md",
+  "sha256": "5b01530ff0f4eabf59b073678d74c740829cc3bb24c2ed47f49fcd798fdaffa1",
+  "autor": "Marco Antonio Rojas Valdovinos",
+  "citacion_obligatoria": "Marco Antonio Rojas Valdovinos - KRONOS 2026",
+  "fecha_manifiesto": "2026-07-14",
+  "lugar": "Tecamac, Estado de México, México",
+  "licencia": "CC BY-NC-ND 4.0",
+  "principios": [
+    "Integridad",
+    "Trazabilidad",
+    "No Comercialización",
+    "No Entrenamiento de IA",
+    "Citación Obligatoria",
+    "Defensa Activa"
+  ],
+  "autoria": "100% Marco Antonio Rojas Valdovinos, IA como herramienta, no como co-autora",
+  "gobernanza_operativa_sepolia": "51% Humano / 49% IA - solo para operación de contratos, no para autoría de este manifiesto",
+  "sellado_en": "2026-12-07T23:45:04.999905-06:00",
+  "verificacion": "sha256sum manifiesto_kronos_2026.md debe dar este hash"
+}
