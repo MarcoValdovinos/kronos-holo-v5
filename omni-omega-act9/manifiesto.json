@@ -1,0 +1,55 @@
+{
+  "proyecto": "OMNI-OMEGA Act 9 - La Fusion de los Motores - LERMA 2099",
+  "gobernanza": "51% Humano / 49% IA",
+  "colores": {
+    "oro": "#FFD700",
+    "morado": "#A855F7",
+    "negro": "#000000"
+  },
+  "modulos": {
+    "01-portal": {
+      "desc": "Tunel 6 pilares, gateway DID",
+      "archivo": "KronosOmniOmegaAct9.sol - anclarPortal"
+    },
+    "02-trono": {
+      "desc": "Trono cromado con ojo, asiento arquitecto",
+      "archivo": "ocuparTrono"
+    },
+    "03-octaedro": {
+      "desc": "Boveda 8 caras, geometria sagrada",
+      "archivo": "sellarCara 0-7"
+    },
+    "04-torres": {
+      "desc": "5 vistas torre, 5 capas",
+      "archivo": "Red, Consenso, Datos, Identidad, Interfaz"
+    },
+    "05-chip": {
+      "desc": "Chip HOLO V5, 12 diamantes",
+      "archivo": "anclarChip"
+    },
+    "06-ciudad": {
+      "desc": "Ciudad vertical 5 cortes, nodos",
+      "archivo": "nodosActivos"
+    },
+    "07-motores": {
+      "desc": "5 motores: Torre, Arco, Ciudad, Plataforma, Hexagono",
+      "archivo": "encenderMotor 1-5"
+    },
+    "08-fusion": {
+      "desc": "Fusion azul + dorado",
+      "archivo": "activarFusion"
+    },
+    "09-lerma2099": {
+      "desc": "Ciudad final LERMA 2099",
+      "archivo": "verificarFusion"
+    }
+  },
+  "contratos_ya_en_sepolia": {
+    "HoloV5": "0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8",
+    "Gobernanza": "0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119",
+    "PuenteBoro": "0x34c09e700E9f927C67793B78513cefD1657ef6Fd",
+    "Oraculo": "0x2b99551481E4639E83eE4548F7F1BBeD04A140F7",
+    "VCAncla": "0x93c450ac582a73cd3e88372d9476eb8d90a99d89"
+  },
+  "manifiesto_sha256": "73791c972b58ef80ce4f4a2f7174123133259aa9e06bf3a9293bdecc521447d7"
+}
