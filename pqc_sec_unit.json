@@ -1,0 +1,9 @@
+{
+  "modulo": "PQC-SEC-UNIT v3.2",
+  "rev": "3.2",
+  "pqc_real": true,
+  "gpg_ok": true,
+  "ots_sha256": "3629c96bb81b849b0e45632c80d7b1c97d5fab484552dacd2f4bb678e82dc73c",
+  "timestamp": "2026-12-09T02:45:29Z",
+  "nota": "Hardware PUF no disponible en Termux, se usa Secure Element logico .gnupg"
+}

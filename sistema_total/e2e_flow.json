@@ -1,0 +1,41 @@
+{
+  "flujo": [
+    {
+      "paso": "INGEST",
+      "dato": "evidencia-ingest",
+      "timestamp": "2026-12-09T02:45:29Z"
+    },
+    {
+      "paso": "PROCESS",
+      "dato": "evidencia-process",
+      "timestamp": "2026-12-09T02:45:29Z"
+    },
+    {
+      "paso": "STORE",
+      "dato": "evidencia-store",
+      "timestamp": "2026-12-09T02:45:29Z"
+    },
+    {
+      "paso": "GOVERN",
+      "dato": "evidencia-govern",
+      "timestamp": "2026-12-09T02:45:29Z"
+    },
+    {
+      "paso": "SECURE",
+      "dato": "evidencia-secure",
+      "timestamp": "2026-12-09T02:45:29Z"
+    },
+    {
+      "paso": "DELIVER",
+      "dato": "evidencia-deliver",
+      "timestamp": "2026-12-09T02:45:29Z"
+    },
+    {
+      "paso": "ARCHIVE",
+      "dato": "evidencia-archive",
+      "timestamp": "2026-12-09T02:45:29Z"
+    }
+  ],
+  "gobernanza": "51/49",
+  "uptime_objetivo": "99.97%"
+}
