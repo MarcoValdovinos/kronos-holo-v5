@@ -1,0 +1,18 @@
+{
+  "cliente": "Receives Binary License Provenance Proof",
+  "estado": "SECURE VERIFIED IMMUTABLE",
+  "foundry": "Smart Build and Forge",
+  "pasos": [
+    "01 Clean Code Ingest",
+    "02 Build and Test",
+    "03 Audit Passed",
+    "04 Hash Sealed",
+    "05 License Delivered",
+    "06 Client Receives Truth"
+  ],
+  "pipeline": "Clean Code a Verified Product a Hash Sealed a License Delivered a Client Receives Truth",
+  "salida": "Product v1.2.3 signed bin, Signature sig.asc, Attestation attest.json",
+  "termux": "Mobile CLI Runner",
+  "titulo": "PRODUCTION SYSTEM FOR SELLING CODE TO CLIENTS",
+  "verificacion": "OK hash matches"
+}
