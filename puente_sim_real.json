@@ -1,6 +1,6 @@
 {
   "cadena": "11155111 Sepolia",
-  "cast": "verificarFusion 1, calcularYield 85, verificar PENDIENTE selector, no fallo de sello",
+  "cast": "verificarFusion 1, calcularYield 85, ejecutar PENDIENTE hasta Dec 9 22:53 timelock",
   "contratos": {
     "Gobernanza": "0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119",
     "HoloV5": "0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8",
@@ -14,7 +14,7 @@
   "gobernanza": "51 por ciento humano decide, 49 por ciento IA propone",
   "indice_hashes": {
     "FINAL_CROWN_SEAL.json": "483fa902f3ec75d5c4c280d1d5f3e53eb6700447b49cd46c86ed5c60378228a2",
-    "LICENSE_TechCorp_Mexico.json": "ad0d60ac262c63f9a9705c185b881b71b043064559bdfd73c37fe42c57e5a373",
+    "LICENSE_TechCorp_Mexico.json": "a49a5df4d1280e68c4a163652be6466587340a2784e415db38eb13d6ffcc7c49",
     "PRUEBA_FINAL_7_CONTRATOS.json": "a27e53fead345c837b12a4f691c77eb264831be5938793a2cc2ca9e598063fd6",
     "PRUEBA_FINAL_MANIFIESTO.json": "d201d50caa0128b0010d11d45951fce2b90106d04fd110130dcd912635449005",
     "activacion.json": "2b71b80566d9006d4ea4e8c74162d73f5afaf044410b7dd9b3995aedbe0db605",
@@ -40,6 +40,7 @@
     "propuesta_aprobada.json": "9ceb530b8449b1a664ebbf66d30d2cab450dfd1c7d699ec4130805ba280acd02",
     "prueba_fuego.json": "9e3a97657ee4c1e8ded5dcb3243348ef7324823f60c474c1163e6927965e9ff7",
     "prueba_onchain.json": "d84aa360f1514e35c0b22210692637b39b5347cc2188f85b6ba66902f4744b10",
+    "puente_sim_real.json": "5395b1dbab899d6b4ba4775263c863e3111d1d4e802c0a32720aa10c781b12be",
     "recovery.json": "74d2326c8cfb675087582a31054fbf7d92d94b869bf69fca1436359706ae575a",
     "roles.json": "f03e0cd3976d91afc9246e98f558122b9a11a34870587d7ace96da3f920b183b",
     "sello_fabrica.json": "76e372b5c8438f0f46030f94a727eabf8560346da66da7b3bf787e6134e66783",
@@ -50,11 +51,11 @@
     "venta_codigo.json": "2841cd9369a8e417a97cfbcd6cce55a176ce786cbb06cfa7f0932e6bc42383d2",
     "verificacion.json": "ce8a4b6e5f0d3b29ece9fa69e78fc5519a03fff6ac880c8314db03d4809c7738"
   },
-  "licencia": "TechCorp Mexico amount 500 ACTIVE GPG Good signature ARKHE-CI-SIGN",
+  "licencia": "TC Mexico amount 500 TEST GPG Good signature ARKHE-CI-SIGN, nota TEST no es cliente real",
   "realidad": "Sepolia contratos desplegados, GH commits con tag v1.0-final-crown-v3, GPG SIGN-3 verificado, OTS Bitcoin, manifiesto anclado, licencia TC verificada",
   "regla": "Simulacion se marca como simulacion, realidad se verifica con hash mas GPG mas cast mas GH",
   "simulacion": "Servidores, clientes, latencia, throughput, timeline 2026 a 2099, expansion, nube, negocio autonomo, pagos, son maqueta para vender y operar, no son servidores reales",
   "titulo": "PUENTE SIMULACION a REALIDAD KRONOS HOLO V5",
-  "total_archivos_json": 36,
+  "total_archivos_json": 37,
   "veredicto": "UNIDO SIN MEZCLAR, SIMULACION MARCADA, REALIDAD VERIFICABLE"
 }
