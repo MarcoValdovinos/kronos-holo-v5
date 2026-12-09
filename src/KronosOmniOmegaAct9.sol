@@ -26,12 +26,14 @@ contract KronosOmniOmegaAct9 {
     event CaraSellada(uint8 cara, bytes32 h);
     event MotorEncendido(uint8 motor);
     event FusionActivada();
+    event NodosActualizados(uint256 nodos);
 
     constructor() { arquitecto = msg.sender; torres = ["Red","Consenso","Datos","Identidad","Interfaz"]; }
     function anclarPortal(bytes32 h) external { require(msg.sender==arquitecto,"Solo arquitecto"); portalHash=h; emit PortalAnclado(h); }
     function ocuparTrono() external { require(msg.sender==arquitecto,"Solo arquitecto"); tronoOcupadoPor=msg.sender; emit TronoOcupado(msg.sender); }
     function sellarCara(uint8 cara, bytes32 h) external { require(msg.sender==arquitecto,"Solo arquitecto"); require(cara<8,"0-7"); caras[cara]=h; emit CaraSellada(cara,h); }
     function anclarChip(bytes32 h) external { require(msg.sender==arquitecto,"Solo arquitecto"); chipHash=h; }
+    function setNodosActivos(uint256 n) external { require(msg.sender==arquitecto,"Solo arquitecto"); nodosActivos=n; emit NodosActualizados(n); }
     function encenderMotor(uint8 m) external { require(msg.sender==arquitecto,"Solo arquitecto"); require(m>=1 && m<=5,"1-5"); motores[m]=true; emit MotorEncendido(m); }
     function activarFusion() external {
         require(msg.sender==arquitecto,"Solo arquitecto");
