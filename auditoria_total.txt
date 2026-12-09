@@ -1,0 +1,260 @@
+===== GIT =====
+13a21e4 feat: llave publica ARKHE-ZERO-SIGN 4A368810
+c58c9b3 feat: Manifiesto Ancla on-chain 0xc0D0CD026E Block 12293539 - verificar true
+f5da73e feat: Manifiesto KRONOS raiz sellado - SHA256 5b01530f - 14 Julio 2026
+d15d252 feat: OMNI-OMEGA Act 9 desplegado + activacion - 0xa9fBFF834 Block 12293455
+50f48b5 feat: VC Ancla PQC on-chain - auto desde broadcast
+?? README.md
+?? anvil.log
+?? auditoria_total.txt
+?? broadcast/
+?? cache/
+?? direccion_sepolia.txt
+?? foundry.toml
+?? lib/
+?? out/
+?? prueba_onchain.json
+?? script/AnclarPuente.s.sol
+?? script/Deploy.s.sol
+?? script/DeployGobernanza.s.sol
+?? script/DeployOmniOmega.s.sol
+?? script/DeployOraculo.s.sol
+?? script/DeployPuenteBoro.s.sol
+?? script/DeployVCAncla.s.sol
+?? script/ProbarGobernanza.s.sol
+?? script/ProbarGobernanza2.s.sol
+?? script/VerificarManifiesto.s.sol
+?? src/KronosOraculoYield.sol
+?? src/KronosVCAncla.sol
+?? test/
+?? ver_todo.sh
+?? wallet_sepolia.json
+
+===== ESTRUCTURA =====
+.
+./.git
+./.git/hooks
+./.git/info
+./.git/logs
+./.git/objects
+./.git/refs
+./broadcast
+./broadcast/ActivarOmniOmega.s.sol
+./broadcast/AnclarPuente.s.sol
+./broadcast/Deploy.s.sol
+./broadcast/DeployGobernanza.s.sol
+./broadcast/DeployManifiesto.s.sol
+./broadcast/DeployOmniOmega.s.sol
+./broadcast/DeployOraculo.s.sol
+./broadcast/DeployPuenteBoro.s.sol
+./broadcast/DeployVCAncla.s.sol
+./broadcast/ProbarGobernanza2.s.sol
+./cache
+./cache/ActivarOmniOmega.s.sol
+./cache/AnclarPuente.s.sol
+./cache/Deploy.s.sol
+./cache/DeployGobernanza.s.sol
+./cache/DeployManifiesto.s.sol
+./cache/DeployOmniOmega.s.sol
+./cache/DeployOraculo.s.sol
+./cache/DeployPuenteBoro.s.sol
+./cache/DeployVCAncla.s.sol
+./cache/ProbarGobernanza2.s.sol
+./lib
+./lib/forge-std
+./omni-omega-act9
+./omni-omega-act9/01-portal
+./omni-omega-act9/02-trono
+./omni-omega-act9/03-octaedro
+./omni-omega-act9/04-torres
+./omni-omega-act9/05-chip
+./omni-omega-act9/06-ciudad
+./omni-omega-act9/07-motores
+./omni-omega-act9/08-fusion
+./omni-omega-act9/09-lerma2099
+./out
+./out/ActivarOmniOmega.s.sol
+./out/AnclarPuente.s.sol
+./out/Base.sol
+./out/Deploy.s.sol
+./out/DeployGobernanza.s.sol
+./out/DeployManifiesto.s.sol
+./out/DeployOmniOmega.s.sol
+./out/DeployOraculo.s.sol
+./out/DeployPuenteBoro.s.sol
+./out/DeployVCAncla.s.sol
+./out/IMulticall3.sol
+./out/KronosGobernanzaMainnet.sol
+./out/KronosHoloV5.sol
+./out/KronosHoloV5.t.sol
+./out/KronosManifiestoAncla.sol
+./out/KronosOmniOmegaAct9.sol
+./out/KronosOraculoYield.sol
+./out/KronosPuenteBoro.sol
+./out/KronosVCAncla.sol
+./out/ProbarGobernanza.s.sol
+./out/ProbarGobernanza2.s.sol
+./out/Script.sol
+./out/StdAssertions.sol
+./out/StdChains.sol
+./out/StdCheats.sol
+./out/StdConstants.sol
+./out/StdError.sol
+./out/StdInvariant.sol
+./out/StdJson.sol
+./out/StdMath.sol
+./out/StdStorage.sol
+./out/StdStyle.sol
+./out/StdToml.sol
+./out/StdUtils.sol
+./out/Test.sol
+./out/Vm.sol
+./out/build-info
+./out/console.sol
+./out/safeconsole.sol
+./script
+./src
+./test
+
+===== ARCHIVOS =====
+./PRUEBA_FINAL_7_CONTRATOS.json
+./PRUEBA_FINAL_MANIFIESTO.json
+./README.md
+./anvil.log
+./arkhe-zero-sign.pub
+./auditoria_total.txt
+./broadcast/ActivarOmniOmega.s.sol/11155111/run-1796708057673.json
+./broadcast/ActivarOmniOmega.s.sol/11155111/run-latest.json
+./broadcast/ActivarOmniOmega.s.sol/11155111/run-latest.recovery.lock
+./broadcast/AnclarPuente.s.sol/11155111/run-1796706624468.json
+./broadcast/AnclarPuente.s.sol/11155111/run-latest.json
+./broadcast/AnclarPuente.s.sol/11155111/run-latest.recovery.lock
+./broadcast/Deploy.s.sol/11155111/run-1796704394777.json
+./broadcast/Deploy.s.sol/11155111/run-1796704420968.json
+./broadcast/Deploy.s.sol/11155111/run-1796704665889.json
+./broadcast/Deploy.s.sol/11155111/run-latest.1796704665897.json
+./broadcast/Deploy.s.sol/11155111/run-latest.json
+./broadcast/Deploy.s.sol/11155111/run-latest.recovery.lock
+./broadcast/Deploy.s.sol/31337/run-1796702796142.json
+./broadcast/Deploy.s.sol/31337/run-latest.json
+./broadcast/Deploy.s.sol/31337/run-latest.recovery.lock
+./broadcast/DeployGobernanza.s.sol/11155111/run-1796705144023.json
+./broadcast/DeployGobernanza.s.sol/11155111/run-latest.json
+./broadcast/DeployGobernanza.s.sol/11155111/run-latest.recovery.lock
+./broadcast/DeployManifiesto.s.sol/11155111/run-1796708942382.json
+./broadcast/DeployManifiesto.s.sol/11155111/run-latest.json
+./broadcast/DeployManifiesto.s.sol/11155111/run-latest.recovery.lock
+./broadcast/DeployOmniOmega.s.sol/11155111/run-1796707849316.json
+./broadcast/DeployOmniOmega.s.sol/11155111/run-latest.json
+./broadcast/DeployOmniOmega.s.sol/11155111/run-latest.recovery.lock
+./broadcast/DeployOraculo.s.sol/11155111/run-1796706858509.json
+./broadcast/DeployOraculo.s.sol/11155111/run-latest.json
+./broadcast/DeployOraculo.s.sol/11155111/run-latest.recovery.lock
+./broadcast/DeployPuenteBoro.s.sol/11155111/run-1796705892919.json
+./broadcast/DeployPuenteBoro.s.sol/11155111/run-latest.json
+./broadcast/DeployPuenteBoro.s.sol/11155111/run-latest.recovery.lock
+./broadcast/DeployVCAncla.s.sol/11155111/run-1796707075463.json
+./broadcast/DeployVCAncla.s.sol/11155111/run-latest.json
+./broadcast/DeployVCAncla.s.sol/11155111/run-latest.recovery.lock
+./broadcast/ProbarGobernanza2.s.sol/11155111/run-1796705582005.json
+./broadcast/ProbarGobernanza2.s.sol/11155111/run-latest.json
+./broadcast/ProbarGobernanza2.s.sol/11155111/run-latest.recovery.lock
+./direccion_sepolia.txt
+./foundry.toml
+./manifiesto_kronos_2026.json
+./manifiesto_kronos_2026.md
+./omni-omega-act9/manifiesto.json
+./prueba_onchain.json
+./script/ActivarOmniOmega.s.sol
+./script/AnclarPuente.s.sol
+./script/Deploy.s.sol
+./script/DeployGobernanza.s.sol
+./script/DeployManifiesto.s.sol
+./script/DeployOmniOmega.s.sol
+./script/DeployOraculo.s.sol
+./script/DeployPuenteBoro.s.sol
+./script/DeployVCAncla.s.sol
+./script/ProbarGobernanza.s.sol
+./script/ProbarGobernanza2.s.sol
+./script/VerificarManifiesto.s.sol
+./src/KronosGobernanzaMainnet.sol
+./src/KronosHoloV5.sol
+./src/KronosManifiestoAncla.sol
+./src/KronosOmniOmegaAct9.sol
+./src/KronosOraculoYield.sol
+./src/KronosPuenteBoro.sol
+./src/KronosVCAncla.sol
+./test/KronosHoloV5.t.sol
+./ver_todo.sh
+./verificador.html
+./wallet_sepolia.json
+
+===== FORGE BUILD =====
+Compiling 13 files with Solc 0.8.37
+Solc 0.8.37 finished in 488.40ms
+Error: Compiler run failed:
+Error (2314): Expected ',' but got 'Number'
+ --> script/VerificarManifiesto.s.sol:8:31:
+  |
+8 |         bytes32 h = [STRIPPED 66 bytes];
+  |                               ^^
+
+===== FORGE TEST =====
+No files changed, compilation skipped
+
+Ran 3 tests for test/KronosHoloV5.t.sol:KronosTest
+[PASS] testAncla() (gas: 20309)
+[PASS] testGobernanza5149() (gas: 307171)
+[PASS] testRechazaSin51() (gas: 239817)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 3.82ms (2.51ms CPU time)
+
+Ran 1 test suite in 16.40ms (3.82ms CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
+
+===== MANIFIESTO SHA =====
+5b01530ff0f4eabf59b073678d74c740829cc3bb24c2ed47f49fcd798fdaffa1  manifiesto_kronos_2026.md
+{
+  "proyecto": "KRONOS - Arquitectura de Legado Digital - 7 CONTRATOS SEPOLIA + MANIFIESTO RAIZ",
+  "red": "Sepolia 11155111",
+  "arquitecto": "0xef48539cf653E44cA6C7DC0501EF768668185cdf",
+  "manifiesto_raiz": {
+    "documento": "manifiesto_kronos_2026.md",
+    "sha256": "5b01530ff0f4eabf59b073678d74c740829cc3bb24c2ed47f49fcd798fdaffa1",
+    "fecha_manifiesto": "2026-07-14",
+    "lugar": "Tecamac, Estado de México, México",
+    "licencia": "CC BY-NC-ND 4.0",
+    "citacion": "Marco Antonio Rojas Valdovinos - KRONOS 2026",
+    "contrato": "0xc0D0CD026E950e9c71B18FE3cB4658A82f0dE5DC",
+    "tx": "[STRIPPED 66 bytes]",
+    "block": 12293539,
+    "verificar": true
+  },
+  "contratos": {
+    "HoloV5": "0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8",
+    "Gobernanza": "0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119",
+    "PuenteBoro": "0x34c09e700E9f927C67793B78513cefD1657ef6Fd",
+    "Oraculo": "0x2b99551481E4639E83eE4548F7F1BBeD04A140F7",
+    "VCAncla": "0x93c450ac582a73cd3e88372d9476eb8d90a99d89",
+    "OmniOmegaAct9": "0xa9fBFF834B948cA24A24d1b5f798b0A0dDa8d1d3",
+    "ManifiestoAncla": "0xc0D0CD026E950e9c71B18FE3cB4658A82f0dE5DC"
+  },
+  "omni_omega": {
+    "portalHash": "[STRIPPED 66 bytes]",
+    "chipHash": "[STRIPPED 66 bytes]",
+    "verificarFusion": 1,
+    "block_activacion": 12293469
+  },
+  "propuesta_001": {
+    "hash": "[STRIPPED 66 bytes]",
+    "ejecutable_desde": "Wed Dec 9 22:53:12 CST 2026"
+  },
+  "verificador": "https://marcovaldovinos.github.io/kronos-holo-v5/verificador.html",
+  "mainnet": "NO DESPLEGADO - bloqueado hasta auditoria externa + multisig 2-de-3 + aprobacion explicita"
+}
+===== CONTRATOS ONCHAIN =====
+0xd34Dd23779567c2Fa807FDa10786A3d780f9dDF8 : 10623 bytes de codigo
+0xC17d2A5FAddD8AFd7E5B51E68e64aa1862d2A119 : 3723 bytes de codigo
+0x34c09e700E9f927C67793B78513cefD1657ef6Fd : 2297 bytes de codigo
+0x2b99551481E4639E83eE4548F7F1BBeD04A140F7 : 2889 bytes de codigo
+0x93c450ac582a73cd3e88372d9476eb8d90a99d89 : 4915 bytes de codigo
+0xa9fBFF834B948cA24A24d1b5f798b0A0dDa8d1d3 : 9237 bytes de codigo
+0xc0D0CD026E950e9c71B18FE3cB4658A82f0dE5DC : 2513 bytes de codigo

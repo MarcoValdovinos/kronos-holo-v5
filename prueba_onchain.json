@@ -1,0 +1,12 @@
+{
+  "contrato": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "chain": 31337,
+  "block": 1,
+  "tx_deploy": "[STRIPPED 66 bytes]",
+  "hashTrono": "0x9b1e62c04675d7168aa8c3107752de68f8144ecaf1e62866d19199e0277a112c",
+  "hashBoro": "0xa9be974b073cf4a6e1b7ca51e9a7d274ccf481151b716245e3b05dea45404100",
+  "hashHoloV5": "0x22caf5d61983aa130a51a90705f6804cf202865d9e88faaae14d83fbc6854b2f",
+  "arquitecto": "Marco Antonio Rojas Valdovinos",
+  "gobernanza": "51% Humano + 49% IA",
+  "estado": "DESPLEGADO EN CADENA LOCAL REAL - LISTO PARA SEPOLIA"
+}
