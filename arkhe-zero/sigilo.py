@@ -1,10 +1,13 @@
 import pathlib
-a=[]
-a.append([STRIPPED 32 bytes])
-a.append('<rect width="600" height="600" fill="black"/>')
-a.append('<circle cx="300" cy="300" r="220" fill="none" stroke="gold"/>')
-a.append('<text x="300" y="280" fill="gold" text-anchor="middle">KRONOS</text>')
-a.append('<text x="300" y="320" fill="white" text-anchor="middle">51 / 49</text>')
-a.append('</svg>')
-pathlib.Path('arkhe-zero-sigilo.svg').write_text('\n'.join(a))
+LT = chr(60)
+GT = chr(62)
+Q = chr(34)
+a = []
+a.append(LT + 'svg width=' + Q + '600' + Q + ' height=' + Q + '600' + Q + GT)
+a.append(LT + 'rect width=' + Q + '600' + Q + ' height=' + Q + '600' + Q + ' fill=' + Q + 'black' + Q + ' /' + GT)
+a.append(LT + 'circle cx=' + Q + '300' + Q + ' cy=' + Q + '300' + Q + ' r=' + Q + '220' + Q + ' fill=' + Q + 'none' + Q + ' stroke=' + Q + 'gold' + Q + ' /' + GT)
+a.append(LT + 'text x=' + Q + '300' + Q + ' y=' + Q + '280' + Q + ' fill=' + Q + 'gold' + Q + ' text-anchor=' + Q + 'middle' + Q + GT + 'KRONOS' + LT + '/text' + GT)
+a.append(LT + 'text x=' + Q + '300' + Q + ' y=' + Q + '320' + Q + ' fill=' + Q + 'white' + Q + ' text-anchor=' + Q + 'middle' + Q + GT + '51 / 49' + LT + '/text' + GT)
+a.append(LT + '/svg' + GT)
+pathlib.Path('arkhe-zero-sigilo.svg').write_text(chr(10).join(a))
 print('sigilo listo')
