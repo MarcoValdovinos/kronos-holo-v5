@@ -7,3 +7,8 @@ cache/
 out/
 broadcast/
 lib/
+wallet_sepolia.json
+wallet_*.json
+*.key
+wallet_sepolia.json
+wallet_*.json
