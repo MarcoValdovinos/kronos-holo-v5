@@ -1,0 +1,13 @@
+{
+  "balanceador": "LOAD BALANCER HEALTHY, Avg Latency 12ms",
+  "clientes": "1287 activos",
+  "errores": 0,
+  "salud": "100 por ciento",
+  "servidores": [
+    "Server-01 NODE-A ONLINE, CPU 34 por ciento, RAM 12.8GB de 32GB",
+    "Server-02 NODE-B ONLINE, CPU 41 por ciento, RAM 14.2GB de 32GB",
+    "Server-03 NODE-C ONLINE, CPU 29 por ciento, RAM 11.1GB de 32GB"
+  ],
+  "titulo": "PRODUCTION SERVERS REFINED AND RUNNING",
+  "verificacion": "VERIFIED"
+}

@@ -1,0 +1,24 @@
+{
+  "controles": [
+    "Human Oversight 51 por ciento",
+    "AI Recommendation 49 por ciento",
+    "Consensus Threshold 2 de 3"
+  ],
+  "estado": "LIVE VERIFIED AUDITABLE",
+  "gobernanza": "51 por ciento humano decide, 49 por ciento IA propone",
+  "pasos": [
+    "1 Human Proposal",
+    "2 AI Optimize",
+    "3 Hash Seal",
+    "4 Execute",
+    "5 Evidence Ocean",
+    "6 Client Delivery"
+  ],
+  "stack": [
+    "ML-KEM-768",
+    "ML-DSA-65",
+    "GPG",
+    "OTS"
+  ],
+  "titulo": "MAXIMUM END-TO-END E2E FLOW QUANTUM GOVERNANCE"
+}
