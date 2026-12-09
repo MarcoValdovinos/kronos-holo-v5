@@ -1,0 +1,8 @@
+{
+  "version": "Q-SYS 2.4.1-PQC",
+  "estado": "OPERATIONAL",
+  "nodos": "12 de 12",
+  "pqc": "ML-KEM-768 mas ML-DSA-65",
+  "rotacion": "24h",
+  "tiempo": "2026-12-09T03:19:48Z"
+}
