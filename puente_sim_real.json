@@ -51,8 +51,8 @@
     "verificacion.json": "ce8a4b6e5f0d3b29ece9fa69e78fc5519a03fff6ac880c8314db03d4809c7738"
   },
   "licencia": "TechCorp Mexico amount 500 ACTIVE GPG Good signature ARKHE-CI-SIGN",
-  "realidad": "Sepolia contratos desplegados, \u3010entity-GitHub\u00a6canonical_name=GitHub\u3011 commits con tag v1.0-final-crown-v3, GPG SIGN-3 verificado, OTS Bitcoin, manifiesto anclado, licencia TechCorp verificada",
-  "regla": "Simulacion se marca como simulacion, realidad se verifica con hash mas GPG mas cast mas \u3010entity-GitHub\u00a6canonical_name=GitHub\u3011",
+  "realidad": "Sepolia contratos desplegados, GH commits con tag v1.0-final-crown-v3, GPG SIGN-3 verificado, OTS Bitcoin, manifiesto anclado, licencia TC verificada",
+  "regla": "Simulacion se marca como simulacion, realidad se verifica con hash mas GPG mas cast mas GH",
   "simulacion": "Servidores, clientes, latencia, throughput, timeline 2026 a 2099, expansion, nube, negocio autonomo, pagos, son maqueta para vender y operar, no son servidores reales",
   "titulo": "PUENTE SIMULACION a REALIDAD KRONOS HOLO V5",
   "total_archivos_json": 36,
