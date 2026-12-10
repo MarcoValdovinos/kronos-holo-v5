@@ -1,0 +1,70 @@
+=== AUDITORIA LOCAL SIN AGENTES EXTERNOS ===
+--- forge build ---
+No files changed, compilation skipped
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/KronosGobernanzaMainnet.sol:25:17
+   │
+25 │         require(block.timestamp >= propuestoEn[hashPropuesta] + TIMELOCK, "Timelock 48h no cumplido");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[uninitialized-state]: state variable is read but never written
+   ╭▸ src/KronosOmniOmegaAct9.sol:16:5
+   │
+16 │     uint256 public nodosActivos;
+   │     ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/uninitialized-state
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/KronosGobernanzaSoberana.sol:18:17
+   │
+18 │         require(block.timestamp >= propuestoEn[h] + TIMELOCK, "Timelock 48h");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+--- git status ---
+ M .gitignore
+ M forensic_report.json
+ M governance_packet.json
+?? 85
+?? Dockerfile
+?? LICENSE_TechCorp_Mexico.json
+?? LICENSE_TechCorp_Mexico.json.asc
+?? auditoria_local.sh
+?? backup_vault.sh
+?? checklist_real.json
+?? deliver_client.py
+?? elegir_tanda.sh
+?? fire_test.py
+?? gemini_ayuda_proyecto.txt
+?? gemini_docs.txt
+?? governance_packet.json.asc
+?? governance_packet.sig
+?? hash.txt
+?? hash.txt.ots
+?? lab_report.py
+?? maquina_negocio_real.json
+?? orquestacion_logs/
+?? orquestacion_todos_logs/
+?? orquestar_pulir.sh
+?? orquestar_todos.sh
+?? orquestar_v3.sh
+?? orquestar_v4.sh
+?? orquestar_v5.sh
+?? orquestar_v6.sh
+?? orquestar_v8.sh
+?? payment_webhook.py
+?? recibo_test.json
+?? sovereign_flow.py
+?? verify_sovereign.py
+--- archivos que NUNCA se suben ---
+ls: cannot access 'wallet*.json': No such file or directory
+-rw-------. 1 u0_a344 u0_a344 5797 Dec  7 22:08 anvil.log
+-rw-------. 1 u0_a344 u0_a344 4032 Dec  8 22:09 keys_dsa.sec
+-rw-------. 1 u0_a344 u0_a344 2400 Dec  8 22:09 keys_kem.sec
+-rw-------. 1 u0_a344 u0_a344  178 Dec  8 21:19 mantenimiento.log
+-rw-------. 1 u0_a344 u0_a344  442 Dec  8 22:19 payment.log
+=== FIN ===

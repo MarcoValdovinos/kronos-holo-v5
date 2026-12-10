@@ -1,6 +1,1 @@
-{
-  "policy": "gobernanza_v1.json",
-  "timestamp": "2026-12-09T02:35:40Z",
-  "decision": "51% Humano decide, 49% IA propone",
-  "version": "gobernanza_v1.0"
-}
+{"decision": "51% Humano aprueba, 49% IA propone", "policy": "governance_v1.json", "status": "APROBADO", "timestamp": "2026-12-09T04:09:07.091903+00:00"}

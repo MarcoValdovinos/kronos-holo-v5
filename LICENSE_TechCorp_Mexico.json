@@ -1,0 +1,8 @@
+{
+  "amount": 500,
+  "issuedTo": "TechCorp Mexico",
+  "nota": "TEST, no es cliente real, no cobrar, placeholder",
+  "status": "TEST",
+  "timestamp": "2026-12-08T22:19:52.672698",
+  "type": "ARKHE-SYMBI-COMMERCIAL-LICENSE"
+}

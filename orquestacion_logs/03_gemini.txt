@@ -1,0 +1,16 @@
+Ripgrep is not available. Falling back to GrepTool.
+Attempt 1 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request
+    at file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:263866:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async Models.generateContent (file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:264838:16)
+    at async file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:307808:26
+    at async file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:283594:23
+    at async retryWithBackoff (file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:304863:23)
+    at async BaseLlmClient._generateWithRetry (file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:305134:14)
+    at async BaseLlmClient.generateJson (file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:305027:21)
+    at async NumericalClassifierStrategy.route (file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:356240:28)
+    at async CompositeStrategy.route (file:///data/data/com.termux/files/usr/lib/node_modules/@mmmbuto/gemini-cli-termux/bundle/chunk-IB4Q6NBY.js:356311:26)
+(node:29544) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Operation cancelled.
+[ERROR] Operation cancelled.

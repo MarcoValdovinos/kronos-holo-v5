@@ -1,8 +1,9 @@
 {
-  "timestamp": "2026-12-09T02:35:40Z",
-  "version": "gobernanza_v1.0",
-  "sha3_512_seal": "201722a24a81925e4f07747a0ef97b128384e6590a653ba7a0213a4b72228e16c6f8da2b70fe4b4c5be1785dff56d5c470addf71e4cb09050c410290f2a5140d",
-  "ed25519_sig": "7aae9fd704d4d8bf255f2043870f80a31c6e1f4c948d6ff094b999acecc098f7425c6f73c08921bb2549c97d2b51790a29649e6e1e9c8fac6ec1d2308bdc0e05",
-  "pqc_real": true,
-  "status": "VERIFICADO"
+    "timestamp": "2026-12-09T04:09:13.912696+00:00",
+    "hash_sha256": "c17da6c34d306184d8acea4cf1e10d3e5cf8d50467172d5958af8f4ffbdaf3fd",
+    "kem_algorithm": "ML-KEM-768",
+    "dsa_algorithm": "ML-DSA-65",
+    "gpg_signed": true,
+    "ots_anchored": true,
+    "status": "SYSTEM SECURE - READY FOR AUDIT"
 }

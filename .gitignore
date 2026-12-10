@@ -1,14 +1,16 @@
-# Secretos (NUNCA subir esto)
-wallet_sepolia.json
-.env
 
 # Compilaciones de Foundry
-cache/
-out/
-broadcast/
-lib/
-wallet_sepolia.json
-wallet_*.json
+# Secretos (NUNCA subir esto)
 *.key
-wallet_sepolia.json
+.env
+broadcast/
+cache/
+lib/
+out/
 wallet_*.json
+wallet_sepolia.json
+keys_dsa.sec
+keys_kem.sec
+keys_dsa.pub
+keys_kem.pub
+payment.log

@@ -1,0 +1,25 @@
+No files changed, compilation skipped
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/KronosGobernanzaMainnet.sol:25:17
+   │
+25 │         require(block.timestamp >= propuestoEn[hashPropuesta] + TIMELOCK, "Timelock 48h no cumplido");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[uninitialized-state]: state variable is read but never written
+   ╭▸ src/KronosOmniOmegaAct9.sol:16:5
+   │
+16 │     uint256 public nodosActivos;
+   │     ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/uninitialized-state
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/KronosGobernanzaSoberana.sol:18:17
+   │
+18 │         require(block.timestamp >= propuestoEn[h] + TIMELOCK, "Timelock 48h");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+

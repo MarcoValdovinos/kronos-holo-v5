@@ -1,0 +1,20 @@
+{
+  "checklist": "produccion",
+  "total": 11,
+  "completados": 0,
+  "items": {
+    "auditoria_externa": false,
+    "fuzz": false,
+    "fork_mainnet": false,
+    "multisig_2de3_timelock_48h": false,
+    "monitoreo_pausa": false,
+    "runbook": false,
+    "dpa_privacidad": false,
+    "backups_dr": false,
+    "scorecard_9mas": false,
+    "sbom_pinned": false,
+    "revision_final": false
+  },
+  "estado": "PENDING",
+  "mainnet": "BLOQUEADO_HASTA_AUDITORIA"
+}
